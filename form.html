@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration form</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <script src="js/bootstrap.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div
+            style="margin: auto;background-color: rgb(15, 138, 209); border-radius: 10px;border: 2px solid black ; padding: 50px;">
+            <div class="row">
+                <div class="col-sm-3"></div>
+                <div class="col-sm-6" style="margin: 0%; padding: 0%; text-align: center;">
+                    <h1 style="background-color: purple;color: white;font-family: 'Times New Roman', Times, serif;">
+                        Student Registration form</h1>
+                </div>
+                <div class="col-sm-3"></div>
+            </div>
+            <div class="row">
+                <div class="col-sm-3"></div>
+                <div class="col-sm-6">
+                    <form action="/" method="post">
+                        <label for="firstname" class="form-lebel"><b>First Name</b></label>
+                        <input type="text" id="firstname" name="firstname" class="form-control"
+                            placeholder="Enter first name" required>
+                        <label for="lastname" class="form-lebel"><b>Last Name</b></label>
+                        <input type="text" id="lastname" class="form-control name=" lastname"
+                            placeholder="Enter last name" required>
+                        <label for="dob" class="form-lebel"><b>Date of Birth</b></label>
+                        <input type="date" id="don" class="form-control name=" dob" required>
+                        <label for="Email" class="form-lebel"><b>Email ID</b></label>
+                        <input type="email" id="Email" class="form-control name=" email"
+                            placeholder="Enter email address" required>
+                        <label for="mob"><b>Mobile Number</b></label>
+                        <input type="number" id="mob" class="form-control name=" email" placeholder="Enter 10-digit mob"
+                            required>
+                        <label for="gender"><b>Gender </b></label><br>
+                        <input type="radio" id="gender" name="gender" required>Male
+                        <input type="radio" id="gender" name="gender" required>Female <br>
+                        <label for="Address"><b>Address</b></label>
+                        <textarea name="" id="Address" rows="4" cols="40" class="form-control"
+                            placeholder="Enter your address here...."></textarea>
+                        <label for="city"><b>City</b></label>
+                        <input type="text" id="city" name="city" class="form-control" placeholder="Enter your city">
+                        <label for="pin"><b>PIN Code</b></label>
+                        <input type="number" id="pin" name="pincode" class="form-control"
+                            placeholder="Enter 6-digit PIN code" required>
+                        <label for="state"><b>State</b></label>
+                        <input type="text" id="state" name="state" class="form-control" placeholder="Enter State"
+                            required>
+                        <label for="country" class="form-lebel"><b>country</b></label>
+                        <select name="" id="" class="form-control">
+                            <option selected disabled>select country</option>
+                            <option value="">India</option>
+                            <option value="">America</option>
+                            <option value="">Japan</option>
+                            <option value="">Pakistan</option>
+                            <option value="">Nepal</option>
+                        </select>
+                        <label for="hobbies"><b>Hobbies</b></label><br>
+                        <input type="checkbox">Drawing
+                        <input type="checkbox">Singing
+                        <input type="checkbox">Dancing
+                        <input type="checkbox">Sketching
+                        <input type="checkbox">Others
+                        <br>
+                        <label for="qualification"><b>Qualification</b></label><br>
+                        <select name="" id="qualification" class="form-control">
+                            <option selected disabled>Select Qualification</option>
+                            <option value="">High School</option>
+                            <option value="">Intermediate</option>
+                            <option value="">Undergraduate</option>
+                            <option value="">Postgraduate</option>
+                            <option value="">Doctorate</option>
+                        </select>
+                        <br>
+                        <input type="submit" class="form-control" value="submit" name="button"
+                            style=" color: white; background-color: rgb(13, 32, 206);"><br>
+                        <input type="reset" class="form-control" value="Reset" name="button"
+                            style=" color: white; background-color: rgb(13, 32, 206);">
+                    </form>
+                </div>
+                <div class="col-sm-3"></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
